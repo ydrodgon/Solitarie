@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cozy Spider Solitaire</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <span class="suit">♠</span>
+        </div>
+        <div>
+          <p>COZY CARDS</p>
+          <h1>Spider Solitaire</h1>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><span>TIME</span><strong id="time">00:00</strong></div>
+        <div class="stat"><span>MOVES</span><strong id="moves">0</strong></div>
+      </div>
+
+      <div class="actions">
+        <button class="icon-button" id="hintBtn" title="Hint">♧</button>
+        <button class="icon-button" id="undoBtn" title="Undo">↶</button>
+        <button class="new-game" id="newBtn"><span>＋</span> New game</button>
+      </div>
+    </header>
+
+    <section class="felt" id="felt">
+      <div class="completed" id="completed" aria-label="Completed suits"></div>
+      <div class="columns" id="columns"></div>
+      <div class="stock" id="stock" aria-label="Stock pile"></div>
+    </section>
+
+    <div class="toast" id="toast" role="status"></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
