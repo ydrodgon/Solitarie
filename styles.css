@@ -86,7 +86,7 @@ button { font: inherit; }
   gap:12px;
 }
 .column { position:relative; min-width:0; border-radius:5px; }
-.column::after { content:""; position:absolute; inset:0; border:2px dashed transparent; border-radius:5px; }
+.column::after { content:""; position:absolute; inset:0; border:2px dashed transparent; border-radius:5px; pointer-events:none; }
 .column.drop-target::after { border-color:#e6c675; background:rgba(230,198,117,.12); }
 .card {
   position:absolute;
